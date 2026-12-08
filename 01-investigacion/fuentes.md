@@ -14,4 +14,4 @@
 
 ## Búsqueda 3
 - **Pregunta que hice:** ¿Qué estrategias institucionales puede implementar el preceptor, junto con docentes, directivos y familias, para favorecer la adaptación, la asistencia regular, la integración grupal y la continuidad escolar?
-- **Dato obtenido:** Se recomiendan estrategias de detección temprana de inasistencias, entrevistas con estudiantes y familias, planes individuales de reincorporación, talleres de organización escolar, actividades de integración y seguimiento periódico de las trayectorias educativas.
+- **Dato obtenido:** Se recomiendan estrategias de detección temprana de las inasistencias, entrevistas con estudiantes y familias, planes individuales de reincorporación, talleres de organización escolar, actividades de integración y seguimiento periódico de las trayectorias educativas.
