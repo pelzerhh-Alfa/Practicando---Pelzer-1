@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** https://gamma.app/docs/Acompanamiento-de-las-trayectorias-escolares-en-1-ano-B-4oqnp7ryyic0if0
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
