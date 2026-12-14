@@ -1,4 +1,4 @@
-# Datos del estudiante
+# Datos del estudiante 
 
 - **Apellido y nombre:** Pelzer Hermes Horacio
 - **Carrera:** Tecnicatura Superior en Preceptoría
